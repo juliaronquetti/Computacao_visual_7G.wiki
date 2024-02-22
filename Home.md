@@ -1,1 +1,3 @@
-Welcome to the Computacao_visual_7N wiki!
+## Computação Visual 7N
+
+Júlia Ronquetti Rodrigues - 10389531
