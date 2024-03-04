@@ -1,4 +1,6 @@
+
 ## Semana 1: Online - Teoria (O que é Computação Visual?)
+## Júlia Ronquetti Rodrigues - 10389531
 
 Na primeira aula da disciplina, você respondeu à seguinte pergunta: "O que você acha que verá na disciplina? Isto é, qual é a sua ideia de Computação Visual?"
 
