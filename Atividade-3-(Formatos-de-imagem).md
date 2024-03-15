@@ -1,3 +1,6 @@
+## Atividade 3 (Formatos de imagem)
+## Júlia Ronquetti Rodrigues - 10389531
+
 # **Enunciado**
 Nessa semana, vimos que os processos de amostragem e quantização são realizados para converter dados contínuos (capturados por sensores de aquisição de imagens) em dados discretos, resultando na geração de imagens digitais.
 
